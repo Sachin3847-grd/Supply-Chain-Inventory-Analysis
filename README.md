@@ -32,4 +32,4 @@ supplier performance, and product demand.
    pip install -r requirements.txt
 
 2. Run the dashboard:
-   streamlit run app.py
+   streamlit run supply_chain_dashboard.py
